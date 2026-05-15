@@ -1,0 +1,10 @@
+{
+    "email": "0501saurav@gmail.com",
+    "password": "Shreya@2005",
+    "max_requests_per_day": 1,
+    "keywords": [
+        "game"
+    ],
+    "include_note": false,
+    "default_note": "Hi, I came across your profile and would love to connect and learn more about your work!"
+}

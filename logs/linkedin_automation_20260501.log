@@ -1,0 +1,1012 @@
+2026-05-01 01:31:49,510 - LinkedInAutomation - INFO - [MainThread] - Initializing Application...
+2026-05-01 01:31:51,332 - LinkedInAutomation - INFO - [MainThread] - GUI Started.
+2026-05-01 01:32:20,396 - LinkedInAutomation - INFO - [MainThread] - Initializing Application...
+2026-05-01 01:32:20,968 - LinkedInAutomation - INFO - [MainThread] - GUI Started.
+2026-05-01 01:33:07,750 - LinkedInAutomation - INFO - [BotThread] - Initializing secure browser environment...
+2026-05-01 01:33:36,549 - LinkedInAutomation - INFO - [BotThread] - Error during login: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0xd0b373+10553]
+	chromedriver!GetHandleVerifier [0xd0b4a4+10684]
+	chromedriver!(No symbol) [0xb11e10]
+	chromedriver!(No symbol) [0xb5a9da]
+	chromedriver!(No symbol) [0xb5ac7b]
+	chromedriver!(No symbol) [0xb9d162]
+	chromedriver!(No symbol) [0xb7d8b4]
+	chromedriver!(No symbol) [0xb9aa36]
+	chromedriver!(No symbol) [0xb7d606]
+	chromedriver!(No symbol) [0xb50039]
+	chromedriver!(No symbol) [0xb50df4]
+	chromedriver!GetHandleVerifier [0xf8ddb4+292f94]
+	chromedriver!GetHandleVerifier [0xf8937d+28e55d]
+	chromedriver!GetHandleVerifier [0xfa8215+2ad3f5]
+	chromedriver!GetHandleVerifier [0xd24c18+29df8]
+	chromedriver!GetHandleVerifier [0xd2c6fd+318dd]
+	chromedriver!GetHandleVerifier [0xd13c78+18e58]
+	chromedriver!GetHandleVerifier [0xd13e42+19022]
+	chromedriver!GetHandleVerifier [0xcfd45f+263f]
+	KERNEL32!BaseThreadInitThunk [0x75de5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7784d83b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7784d7c1+231]
+
+2026-05-01 01:33:39,097 - LinkedInAutomation - INFO - [BotThread] - Browser closed.
+2026-05-01 01:36:03,402 - LinkedInAutomation - INFO - [MainThread] - Starting test run for 0501sauarv@gmail.com with keyword 'game'
+2026-05-01 01:36:03,405 - LinkedInAutomation - INFO - [MainThread] - Initializing secure browser environment...
+2026-05-01 01:36:11,887 - LinkedInAutomation - INFO - [MainThread] - Navigating to login page...
+2026-05-01 01:36:15,888 - LinkedInAutomation - INFO - [MainThread] - Entering credentials...
+2026-05-01 01:36:39,552 - LinkedInAutomation - INFO - [MainThread] - CRITICAL: CAPTCHA/Security Check detected. Please solve it in the browser.
+2026-05-01 01:36:39,553 - LinkedInAutomation - ERROR - [MainThread] - Login failed in test run
+2026-05-01 01:36:42,174 - LinkedInAutomation - INFO - [MainThread] - Browser closed.
+2026-05-01 01:36:42,174 - LinkedInAutomation - INFO - [MainThread] - Test run complete.
+2026-05-01 01:37:46,128 - LinkedInAutomation - INFO - [MainThread] - Initializing secure browser environment...
+2026-05-01 01:37:54,421 - LinkedInAutomation - INFO - [MainThread] - Navigating to login page...
+2026-05-01 01:37:58,354 - LinkedInAutomation - INFO - [MainThread] - Entering credentials...
+2026-05-01 01:38:06,378 - LinkedInAutomation - INFO - [MainThread] - Login error details: argument of type 'NoneType' is not a container or iterable
+2026-05-01 01:38:06,378 - LinkedInAutomation - ERROR - [MainThread] - Login error: argument of type 'NoneType' is not a container or iterable
+Traceback (most recent call last):
+  File "C:\Users\0501s\Music\LINKEDIN\linkedin_bot.py", line 125, in login
+    wait.until(lambda d: "feed" in d.current_url or d.find_elements(By.ID, "global-nav"))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\support\wait.py", line 113, in until
+    value = method(self._driver)
+  File "C:\Users\0501s\Music\LINKEDIN\linkedin_bot.py", line 125, in <lambda>
+    wait.until(lambda d: "feed" in d.current_url or d.find_elements(By.ID, "global-nav"))
+                         ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: argument of type 'NoneType' is not a container or iterable
+2026-05-01 01:38:09,274 - LinkedInAutomation - INFO - [MainThread] - Browser closed.
+2026-05-01 01:42:28,571 - LinkedInAutomation - INFO - [MainThread] - Initializing secure browser environment...
+2026-05-01 01:42:37,757 - LinkedInAutomation - INFO - [MainThread] - Navigating to login page...
+2026-05-01 01:42:59,955 - LinkedInAutomation - INFO - [MainThread] - Primary login field not found, trying fallback...
+2026-05-01 01:43:20,421 - LinkedInAutomation - INFO - [MainThread] - Login error details: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0xaab373+10553]
+	chromedriver!GetHandleVerifier [0xaab4a4+10684]
+	chromedriver!(No symbol) [0x8b1e10]
+	chromedriver!(No symbol) [0x8fa9da]
+	chromedriver!(No symbol) [0x8fac7b]
+	chromedriver!(No symbol) [0x93d162]
+	chromedriver!(No symbol) [0x91d8b4]
+	chromedriver!(No symbol) [0x93aa36]
+	chromedriver!(No symbol) [0x91d606]
+	chromedriver!(No symbol) [0x8f0039]
+	chromedriver!(No symbol) [0x8f0df4]
+	chromedriver!GetHandleVerifier [0xd2ddb4+292f94]
+	chromedriver!GetHandleVerifier [0xd2937d+28e55d]
+	chromedriver!GetHandleVerifier [0xd48215+2ad3f5]
+	chromedriver!GetHandleVerifier [0xac4c18+29df8]
+	chromedriver!GetHandleVerifier [0xacc6fd+318dd]
+	chromedriver!GetHandleVerifier [0xab3c78+18e58]
+	chromedriver!GetHandleVerifier [0xab3e42+19022]
+	chromedriver!GetHandleVerifier [0xa9d45f+263f]
+	KERNEL32!BaseThreadInitThunk [0x75de5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7784d83b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7784d7c1+231]
+
+2026-05-01 01:43:20,421 - LinkedInAutomation - ERROR - [MainThread] - Login error: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0xaab373+10553]
+	chromedriver!GetHandleVerifier [0xaab4a4+10684]
+	chromedriver!(No symbol) [0x8b1e10]
+	chromedriver!(No symbol) [0x8fa9da]
+	chromedriver!(No symbol) [0x8fac7b]
+	chromedriver!(No symbol) [0x93d162]
+	chromedriver!(No symbol) [0x91d8b4]
+	chromedriver!(No symbol) [0x93aa36]
+	chromedriver!(No symbol) [0x91d606]
+	chromedriver!(No symbol) [0x8f0039]
+	chromedriver!(No symbol) [0x8f0df4]
+	chromedriver!GetHandleVerifier [0xd2ddb4+292f94]
+	chromedriver!GetHandleVerifier [0xd2937d+28e55d]
+	chromedriver!GetHandleVerifier [0xd48215+2ad3f5]
+	chromedriver!GetHandleVerifier [0xac4c18+29df8]
+	chromedriver!GetHandleVerifier [0xacc6fd+318dd]
+	chromedriver!GetHandleVerifier [0xab3c78+18e58]
+	chromedriver!GetHandleVerifier [0xab3e42+19022]
+	chromedriver!GetHandleVerifier [0xa9d45f+263f]
+	KERNEL32!BaseThreadInitThunk [0x75de5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7784d83b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7784d7c1+231]
+Traceback (most recent call last):
+  File "C:\Users\0501s\Music\LINKEDIN\linkedin_bot.py", line 101, in login
+    email_field = wait.until(EC.presence_of_element_located((By.ID, "username")))
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\support\wait.py", line 122, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0xaab373+10553]
+	chromedriver!GetHandleVerifier [0xaab4a4+10684]
+	chromedriver!(No symbol) [0x8b1e10]
+	chromedriver!(No symbol) [0x8fa9da]
+	chromedriver!(No symbol) [0x8fac7b]
+	chromedriver!(No symbol) [0x93d162]
+	chromedriver!(No symbol) [0x91d8b4]
+	chromedriver!(No symbol) [0x93aa36]
+	chromedriver!(No symbol) [0x91d606]
+	chromedriver!(No symbol) [0x8f0039]
+	chromedriver!(No symbol) [0x8f0df4]
+	chromedriver!GetHandleVerifier [0xd2ddb4+292f94]
+	chromedriver!GetHandleVerifier [0xd2937d+28e55d]
+	chromedriver!GetHandleVerifier [0xd48215+2ad3f5]
+	chromedriver!GetHandleVerifier [0xac4c18+29df8]
+	chromedriver!GetHandleVerifier [0xacc6fd+318dd]
+	chromedriver!GetHandleVerifier [0xab3c78+18e58]
+	chromedriver!GetHandleVerifier [0xab3e42+19022]
+	chromedriver!GetHandleVerifier [0xa9d45f+263f]
+	KERNEL32!BaseThreadInitThunk [0x75de5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7784d83b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7784d7c1+231]
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\0501s\Music\LINKEDIN\linkedin_bot.py", line 104, in login
+    email_field = wait.until(EC.presence_of_element_located((By.XPATH, "//input[@name='session_key' or @id='username']")))
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\support\wait.py", line 122, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0xaab373+10553]
+	chromedriver!GetHandleVerifier [0xaab4a4+10684]
+	chromedriver!(No symbol) [0x8b1e10]
+	chromedriver!(No symbol) [0x8fa9da]
+	chromedriver!(No symbol) [0x8fac7b]
+	chromedriver!(No symbol) [0x93d162]
+	chromedriver!(No symbol) [0x91d8b4]
+	chromedriver!(No symbol) [0x93aa36]
+	chromedriver!(No symbol) [0x91d606]
+	chromedriver!(No symbol) [0x8f0039]
+	chromedriver!(No symbol) [0x8f0df4]
+	chromedriver!GetHandleVerifier [0xd2ddb4+292f94]
+	chromedriver!GetHandleVerifier [0xd2937d+28e55d]
+	chromedriver!GetHandleVerifier [0xd48215+2ad3f5]
+	chromedriver!GetHandleVerifier [0xac4c18+29df8]
+	chromedriver!GetHandleVerifier [0xacc6fd+318dd]
+	chromedriver!GetHandleVerifier [0xab3c78+18e58]
+	chromedriver!GetHandleVerifier [0xab3e42+19022]
+	chromedriver!GetHandleVerifier [0xa9d45f+263f]
+	KERNEL32!BaseThreadInitThunk [0x75de5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7784d83b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7784d7c1+231]
+
+2026-05-01 01:43:22,957 - LinkedInAutomation - INFO - [MainThread] - Browser closed.
+2026-05-01 01:44:57,092 - LinkedInAutomation - INFO - [MainThread] - Initializing Application...
+2026-05-01 01:44:57,776 - LinkedInAutomation - INFO - [MainThread] - GUI Started.
+2026-05-01 01:45:29,658 - LinkedInAutomation - INFO - [MainThread] - Initializing Application...
+2026-05-01 01:45:30,242 - LinkedInAutomation - INFO - [MainThread] - GUI Started.
+2026-05-01 01:47:12,219 - LinkedInAutomation - INFO - [MainThread] - Initializing Application...
+2026-05-01 01:47:12,844 - LinkedInAutomation - INFO - [MainThread] - GUI Started.
+2026-05-01 01:48:27,104 - LinkedInAutomation - INFO - [MainThread] - Initializing Application...
+2026-05-01 01:48:27,678 - LinkedInAutomation - INFO - [MainThread] - GUI Started.
+2026-05-01 01:48:42,063 - LinkedInAutomation - INFO - [BotThread] - Initializing secure browser environment...
+2026-05-01 01:48:50,800 - LinkedInAutomation - INFO - [BotThread] - Navigating to login page...
+2026-05-01 01:49:12,848 - LinkedInAutomation - INFO - [BotThread] - Primary login field not found, trying fallback...
+2026-05-01 01:49:33,192 - LinkedInAutomation - INFO - [BotThread] - Login error details: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0xaab373+10553]
+	chromedriver!GetHandleVerifier [0xaab4a4+10684]
+	chromedriver!(No symbol) [0x8b1e10]
+	chromedriver!(No symbol) [0x8fa9da]
+	chromedriver!(No symbol) [0x8fac7b]
+	chromedriver!(No symbol) [0x93d162]
+	chromedriver!(No symbol) [0x91d8b4]
+	chromedriver!(No symbol) [0x93aa36]
+	chromedriver!(No symbol) [0x91d606]
+	chromedriver!(No symbol) [0x8f0039]
+	chromedriver!(No symbol) [0x8f0df4]
+	chromedriver!GetHandleVerifier [0xd2ddb4+292f94]
+	chromedriver!GetHandleVerifier [0xd2937d+28e55d]
+	chromedriver!GetHandleVerifier [0xd48215+2ad3f5]
+	chromedriver!GetHandleVerifier [0xac4c18+29df8]
+	chromedriver!GetHandleVerifier [0xacc6fd+318dd]
+	chromedriver!GetHandleVerifier [0xab3c78+18e58]
+	chromedriver!GetHandleVerifier [0xab3e42+19022]
+	chromedriver!GetHandleVerifier [0xa9d45f+263f]
+	KERNEL32!BaseThreadInitThunk [0x75de5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7784d83b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7784d7c1+231]
+
+2026-05-01 01:49:33,193 - LinkedInAutomation - ERROR - [BotThread] - Login error: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0xaab373+10553]
+	chromedriver!GetHandleVerifier [0xaab4a4+10684]
+	chromedriver!(No symbol) [0x8b1e10]
+	chromedriver!(No symbol) [0x8fa9da]
+	chromedriver!(No symbol) [0x8fac7b]
+	chromedriver!(No symbol) [0x93d162]
+	chromedriver!(No symbol) [0x91d8b4]
+	chromedriver!(No symbol) [0x93aa36]
+	chromedriver!(No symbol) [0x91d606]
+	chromedriver!(No symbol) [0x8f0039]
+	chromedriver!(No symbol) [0x8f0df4]
+	chromedriver!GetHandleVerifier [0xd2ddb4+292f94]
+	chromedriver!GetHandleVerifier [0xd2937d+28e55d]
+	chromedriver!GetHandleVerifier [0xd48215+2ad3f5]
+	chromedriver!GetHandleVerifier [0xac4c18+29df8]
+	chromedriver!GetHandleVerifier [0xacc6fd+318dd]
+	chromedriver!GetHandleVerifier [0xab3c78+18e58]
+	chromedriver!GetHandleVerifier [0xab3e42+19022]
+	chromedriver!GetHandleVerifier [0xa9d45f+263f]
+	KERNEL32!BaseThreadInitThunk [0x75de5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7784d83b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7784d7c1+231]
+Traceback (most recent call last):
+  File "C:\Users\0501s\Music\LINKEDIN\linkedin_bot.py", line 101, in login
+    email_field = wait.until(EC.presence_of_element_located((By.ID, "username")))
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\support\wait.py", line 122, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0xaab373+10553]
+	chromedriver!GetHandleVerifier [0xaab4a4+10684]
+	chromedriver!(No symbol) [0x8b1e10]
+	chromedriver!(No symbol) [0x8fa9da]
+	chromedriver!(No symbol) [0x8fac7b]
+	chromedriver!(No symbol) [0x93d162]
+	chromedriver!(No symbol) [0x91d8b4]
+	chromedriver!(No symbol) [0x93aa36]
+	chromedriver!(No symbol) [0x91d606]
+	chromedriver!(No symbol) [0x8f0039]
+	chromedriver!(No symbol) [0x8f0df4]
+	chromedriver!GetHandleVerifier [0xd2ddb4+292f94]
+	chromedriver!GetHandleVerifier [0xd2937d+28e55d]
+	chromedriver!GetHandleVerifier [0xd48215+2ad3f5]
+	chromedriver!GetHandleVerifier [0xac4c18+29df8]
+	chromedriver!GetHandleVerifier [0xacc6fd+318dd]
+	chromedriver!GetHandleVerifier [0xab3c78+18e58]
+	chromedriver!GetHandleVerifier [0xab3e42+19022]
+	chromedriver!GetHandleVerifier [0xa9d45f+263f]
+	KERNEL32!BaseThreadInitThunk [0x75de5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7784d83b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7784d7c1+231]
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\0501s\Music\LINKEDIN\linkedin_bot.py", line 104, in login
+    email_field = wait.until(EC.presence_of_element_located((By.XPATH, "//input[@name='session_key' or @id='username']")))
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\support\wait.py", line 122, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0xaab373+10553]
+	chromedriver!GetHandleVerifier [0xaab4a4+10684]
+	chromedriver!(No symbol) [0x8b1e10]
+	chromedriver!(No symbol) [0x8fa9da]
+	chromedriver!(No symbol) [0x8fac7b]
+	chromedriver!(No symbol) [0x93d162]
+	chromedriver!(No symbol) [0x91d8b4]
+	chromedriver!(No symbol) [0x93aa36]
+	chromedriver!(No symbol) [0x91d606]
+	chromedriver!(No symbol) [0x8f0039]
+	chromedriver!(No symbol) [0x8f0df4]
+	chromedriver!GetHandleVerifier [0xd2ddb4+292f94]
+	chromedriver!GetHandleVerifier [0xd2937d+28e55d]
+	chromedriver!GetHandleVerifier [0xd48215+2ad3f5]
+	chromedriver!GetHandleVerifier [0xac4c18+29df8]
+	chromedriver!GetHandleVerifier [0xacc6fd+318dd]
+	chromedriver!GetHandleVerifier [0xab3c78+18e58]
+	chromedriver!GetHandleVerifier [0xab3e42+19022]
+	chromedriver!GetHandleVerifier [0xa9d45f+263f]
+	KERNEL32!BaseThreadInitThunk [0x75de5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7784d83b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7784d7c1+231]
+
+2026-05-01 01:49:37,016 - LinkedInAutomation - INFO - [BotThread] - Browser closed.
+2026-05-01 01:51:00,131 - LinkedInAutomation - INFO - [MainThread] - Initializing Application...
+2026-05-01 01:51:00,670 - LinkedInAutomation - INFO - [MainThread] - GUI Started.
+2026-05-01 01:52:35,293 - LinkedInAutomation - INFO - [BotThread] - Initializing secure browser environment...
+2026-05-01 01:52:45,101 - LinkedInAutomation - INFO - [BotThread] - Navigating to login page...
+2026-05-01 01:53:07,236 - LinkedInAutomation - INFO - [BotThread] - Primary login field not found, trying broad search...
+2026-05-01 01:53:27,516 - LinkedInAutomation - INFO - [BotThread] - Login error details: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0xaab373+10553]
+	chromedriver!GetHandleVerifier [0xaab4a4+10684]
+	chromedriver!(No symbol) [0x8b1e10]
+	chromedriver!(No symbol) [0x8fa9da]
+	chromedriver!(No symbol) [0x8fac7b]
+	chromedriver!(No symbol) [0x93d162]
+	chromedriver!(No symbol) [0x91d8b4]
+	chromedriver!(No symbol) [0x93aa36]
+	chromedriver!(No symbol) [0x91d606]
+	chromedriver!(No symbol) [0x8f0039]
+	chromedriver!(No symbol) [0x8f0df4]
+	chromedriver!GetHandleVerifier [0xd2ddb4+292f94]
+	chromedriver!GetHandleVerifier [0xd2937d+28e55d]
+	chromedriver!GetHandleVerifier [0xd48215+2ad3f5]
+	chromedriver!GetHandleVerifier [0xac4c18+29df8]
+	chromedriver!GetHandleVerifier [0xacc6fd+318dd]
+	chromedriver!GetHandleVerifier [0xab3c78+18e58]
+	chromedriver!GetHandleVerifier [0xab3e42+19022]
+	chromedriver!GetHandleVerifier [0xa9d45f+263f]
+	KERNEL32!BaseThreadInitThunk [0x75de5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7784d83b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7784d7c1+231]
+
+2026-05-01 01:53:27,517 - LinkedInAutomation - ERROR - [BotThread] - Login error: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0xaab373+10553]
+	chromedriver!GetHandleVerifier [0xaab4a4+10684]
+	chromedriver!(No symbol) [0x8b1e10]
+	chromedriver!(No symbol) [0x8fa9da]
+	chromedriver!(No symbol) [0x8fac7b]
+	chromedriver!(No symbol) [0x93d162]
+	chromedriver!(No symbol) [0x91d8b4]
+	chromedriver!(No symbol) [0x93aa36]
+	chromedriver!(No symbol) [0x91d606]
+	chromedriver!(No symbol) [0x8f0039]
+	chromedriver!(No symbol) [0x8f0df4]
+	chromedriver!GetHandleVerifier [0xd2ddb4+292f94]
+	chromedriver!GetHandleVerifier [0xd2937d+28e55d]
+	chromedriver!GetHandleVerifier [0xd48215+2ad3f5]
+	chromedriver!GetHandleVerifier [0xac4c18+29df8]
+	chromedriver!GetHandleVerifier [0xacc6fd+318dd]
+	chromedriver!GetHandleVerifier [0xab3c78+18e58]
+	chromedriver!GetHandleVerifier [0xab3e42+19022]
+	chromedriver!GetHandleVerifier [0xa9d45f+263f]
+	KERNEL32!BaseThreadInitThunk [0x75de5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7784d83b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7784d7c1+231]
+Traceback (most recent call last):
+  File "C:\Users\0501s\Music\LINKEDIN\linkedin_bot.py", line 101, in login
+    email_field = wait.until(EC.presence_of_element_located((By.XPATH, "//input[@id='username' or @name='session_key']")))
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\support\wait.py", line 122, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0xaab373+10553]
+	chromedriver!GetHandleVerifier [0xaab4a4+10684]
+	chromedriver!(No symbol) [0x8b1e10]
+	chromedriver!(No symbol) [0x8fa9da]
+	chromedriver!(No symbol) [0x8fac7b]
+	chromedriver!(No symbol) [0x93d162]
+	chromedriver!(No symbol) [0x91d8b4]
+	chromedriver!(No symbol) [0x93aa36]
+	chromedriver!(No symbol) [0x91d606]
+	chromedriver!(No symbol) [0x8f0039]
+	chromedriver!(No symbol) [0x8f0df4]
+	chromedriver!GetHandleVerifier [0xd2ddb4+292f94]
+	chromedriver!GetHandleVerifier [0xd2937d+28e55d]
+	chromedriver!GetHandleVerifier [0xd48215+2ad3f5]
+	chromedriver!GetHandleVerifier [0xac4c18+29df8]
+	chromedriver!GetHandleVerifier [0xacc6fd+318dd]
+	chromedriver!GetHandleVerifier [0xab3c78+18e58]
+	chromedriver!GetHandleVerifier [0xab3e42+19022]
+	chromedriver!GetHandleVerifier [0xa9d45f+263f]
+	KERNEL32!BaseThreadInitThunk [0x75de5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7784d83b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7784d7c1+231]
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\0501s\Music\LINKEDIN\linkedin_bot.py", line 104, in login
+    email_field = wait.until(EC.presence_of_element_located((By.XPATH, "//input[contains(@aria-label, 'Email') or contains(@aria-label, 'Phone')]")))
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\support\wait.py", line 122, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0xaab373+10553]
+	chromedriver!GetHandleVerifier [0xaab4a4+10684]
+	chromedriver!(No symbol) [0x8b1e10]
+	chromedriver!(No symbol) [0x8fa9da]
+	chromedriver!(No symbol) [0x8fac7b]
+	chromedriver!(No symbol) [0x93d162]
+	chromedriver!(No symbol) [0x91d8b4]
+	chromedriver!(No symbol) [0x93aa36]
+	chromedriver!(No symbol) [0x91d606]
+	chromedriver!(No symbol) [0x8f0039]
+	chromedriver!(No symbol) [0x8f0df4]
+	chromedriver!GetHandleVerifier [0xd2ddb4+292f94]
+	chromedriver!GetHandleVerifier [0xd2937d+28e55d]
+	chromedriver!GetHandleVerifier [0xd48215+2ad3f5]
+	chromedriver!GetHandleVerifier [0xac4c18+29df8]
+	chromedriver!GetHandleVerifier [0xacc6fd+318dd]
+	chromedriver!GetHandleVerifier [0xab3c78+18e58]
+	chromedriver!GetHandleVerifier [0xab3e42+19022]
+	chromedriver!GetHandleVerifier [0xa9d45f+263f]
+	KERNEL32!BaseThreadInitThunk [0x75de5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7784d83b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7784d7c1+231]
+
+2026-05-01 01:53:30,025 - LinkedInAutomation - INFO - [BotThread] - Browser closed.
+2026-05-01 01:53:52,736 - LinkedInAutomation - INFO - [MainThread] - Initializing Application...
+2026-05-01 01:53:53,288 - LinkedInAutomation - INFO - [MainThread] - GUI Started.
+2026-05-01 01:53:56,433 - LinkedInAutomation - INFO - [BotThread] - Initializing secure browser environment...
+2026-05-01 01:54:05,322 - LinkedInAutomation - INFO - [BotThread] - Navigating to login page...
+2026-05-01 01:54:15,313 - LinkedInAutomation - INFO - [BotThread] - Entering credentials...
+2026-05-01 01:54:21,671 - LinkedInAutomation - INFO - [BotThread] - Login sequence finished. Checking status...
+2026-05-01 01:54:27,226 - LinkedInAutomation - INFO - [BotThread] - Login state uncertain. Current URL: https://www.linkedin.com/feed/
+2026-05-01 01:54:29,832 - LinkedInAutomation - INFO - [BotThread] - Browser closed.
+2026-05-01 01:55:32,301 - LinkedInAutomation - INFO - [MainThread] - Initializing Application...
+2026-05-01 01:55:32,867 - LinkedInAutomation - INFO - [MainThread] - GUI Started.
+2026-05-01 01:55:39,617 - LinkedInAutomation - INFO - [BotThread] - Initializing secure browser environment...
+2026-05-01 01:55:47,975 - LinkedInAutomation - INFO - [BotThread] - Navigating to login page...
+2026-05-01 01:55:57,182 - LinkedInAutomation - INFO - [BotThread] - Entering credentials...
+2026-05-01 01:56:04,400 - LinkedInAutomation - INFO - [BotThread] - Reached feed. Login successful.
+2026-05-01 01:56:04,446 - LinkedInAutomation - INFO - [BotThread] - Session cookies saved.
+2026-05-01 01:56:07,165 - LinkedInAutomation - INFO - [BotThread] - Processing search page 1...
+2026-05-01 01:56:13,972 - LinkedInAutomation - INFO - [BotThread] - Found 0 potential connections on this page.
+2026-05-01 01:56:15,406 - LinkedInAutomation - INFO - [BotThread] - Processing search page 2...
+2026-05-01 01:56:22,756 - LinkedInAutomation - INFO - [BotThread] - Found 0 potential connections on this page.
+2026-05-01 01:56:24,287 - LinkedInAutomation - INFO - [BotThread] - Processing search page 3...
+2026-05-01 01:56:29,217 - LinkedInAutomation - INFO - [BotThread] - Found 0 potential connections on this page.
+2026-05-01 01:56:30,768 - LinkedInAutomation - INFO - [BotThread] - Processing search page 4...
+2026-05-01 01:56:36,083 - LinkedInAutomation - INFO - [BotThread] - Found 0 potential connections on this page.
+2026-05-01 01:56:37,676 - LinkedInAutomation - INFO - [BotThread] - Processing search page 5...
+2026-05-01 01:56:48,332 - LinkedInAutomation - INFO - [BotThread] - Found 0 potential connections on this page.
+2026-05-01 01:56:48,332 - LinkedInAutomation - INFO - [BotThread] - Automation complete. Total sent: 0
+2026-05-01 01:56:50,937 - LinkedInAutomation - INFO - [BotThread] - Browser closed.
+2026-05-01 01:57:34,252 - LinkedInAutomation - INFO - [MainThread] - Initializing Application...
+2026-05-01 01:57:34,790 - LinkedInAutomation - INFO - [MainThread] - GUI Started.
+2026-05-01 01:58:05,240 - LinkedInAutomation - INFO - [BotThread] - Initializing secure browser environment...
+2026-05-01 01:58:20,295 - LinkedInAutomation - INFO - [BotThread] - Session cookies loaded.
+2026-05-01 01:58:26,406 - LinkedInAutomation - INFO - [BotThread] - Session expired. Logging in fresh...
+2026-05-01 01:58:26,406 - LinkedInAutomation - INFO - [BotThread] - Navigating to login page...
+2026-05-01 01:58:56,569 - LinkedInAutomation - INFO - [BotThread] - Specific fields not found, searching for any inputs...
+2026-05-01 01:58:56,644 - LinkedInAutomation - INFO - [BotThread] - Login error details: Could not find login fields on page.
+2026-05-01 01:58:56,644 - LinkedInAutomation - ERROR - [BotThread] - Login error: Could not find login fields on page.
+Traceback (most recent call last):
+  File "C:\Users\0501s\Music\LINKEDIN\linkedin_bot.py", line 107, in login
+    email_field = wait.until(EC.visibility_of_element_located((By.XPATH, "//input[@id='username' or @name='session_key' or contains(@aria-label, 'Email')]")))
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\support\wait.py", line 122, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0xaab373+10553]
+	chromedriver!GetHandleVerifier [0xaab4a4+10684]
+	chromedriver!(No symbol) [0x8b1e10]
+	chromedriver!(No symbol) [0x8fa9da]
+	chromedriver!(No symbol) [0x8fac7b]
+	chromedriver!(No symbol) [0x93d162]
+	chromedriver!(No symbol) [0x91d8b4]
+	chromedriver!(No symbol) [0x93aa36]
+	chromedriver!(No symbol) [0x91d606]
+	chromedriver!(No symbol) [0x8f0039]
+	chromedriver!(No symbol) [0x8f0df4]
+	chromedriver!GetHandleVerifier [0xd2ddb4+292f94]
+	chromedriver!GetHandleVerifier [0xd2937d+28e55d]
+	chromedriver!GetHandleVerifier [0xd48215+2ad3f5]
+	chromedriver!GetHandleVerifier [0xac4c18+29df8]
+	chromedriver!GetHandleVerifier [0xacc6fd+318dd]
+	chromedriver!GetHandleVerifier [0xab3c78+18e58]
+	chromedriver!GetHandleVerifier [0xab3e42+19022]
+	chromedriver!GetHandleVerifier [0xa9d45f+263f]
+	KERNEL32!BaseThreadInitThunk [0x75de5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7784d83b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7784d7c1+231]
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\0501s\Music\LINKEDIN\linkedin_bot.py", line 118, in login
+    raise Exception("Could not find login fields on page.")
+Exception: Could not find login fields on page.
+2026-05-01 01:58:59,581 - LinkedInAutomation - INFO - [BotThread] - Browser closed.
+2026-05-01 01:59:34,662 - LinkedInAutomation - INFO - [MainThread] - Initializing Application...
+2026-05-01 01:59:35,219 - LinkedInAutomation - INFO - [MainThread] - GUI Started.
+2026-05-01 01:59:42,265 - LinkedInAutomation - INFO - [BotThread] - Initializing secure browser environment...
+2026-05-01 01:59:57,253 - LinkedInAutomation - INFO - [BotThread] - Session cookies loaded.
+2026-05-01 02:00:02,854 - LinkedInAutomation - INFO - [BotThread] - Session expired. Logging in fresh...
+2026-05-01 02:00:02,855 - LinkedInAutomation - INFO - [BotThread] - Navigating to login page...
+2026-05-01 02:00:33,430 - LinkedInAutomation - INFO - [BotThread] - Specific fields not found, checking iframes...
+2026-05-01 02:00:33,757 - LinkedInAutomation - INFO - [BotThread] - Iframe search failed, searching for any inputs...
+2026-05-01 02:00:33,937 - LinkedInAutomation - INFO - [BotThread] - Login error details: Could not find login fields on page. Please ensure you are on the correct login screen.
+2026-05-01 02:00:33,938 - LinkedInAutomation - ERROR - [BotThread] - Login error: Could not find login fields on page. Please ensure you are on the correct login screen.
+Traceback (most recent call last):
+  File "C:\Users\0501s\Music\LINKEDIN\linkedin_bot.py", line 114, in login
+    email_field = wait.until(EC.visibility_of_element_located((By.XPATH, "//input[@id='username' or @name='session_key' or contains(@aria-label, 'Email')]")))
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\support\wait.py", line 122, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0xaab373+10553]
+	chromedriver!GetHandleVerifier [0xaab4a4+10684]
+	chromedriver!(No symbol) [0x8b1e10]
+	chromedriver!(No symbol) [0x8fa9da]
+	chromedriver!(No symbol) [0x8fac7b]
+	chromedriver!(No symbol) [0x93d162]
+	chromedriver!(No symbol) [0x91d8b4]
+	chromedriver!(No symbol) [0x93aa36]
+	chromedriver!(No symbol) [0x91d606]
+	chromedriver!(No symbol) [0x8f0039]
+	chromedriver!(No symbol) [0x8f0df4]
+	chromedriver!GetHandleVerifier [0xd2ddb4+292f94]
+	chromedriver!GetHandleVerifier [0xd2937d+28e55d]
+	chromedriver!GetHandleVerifier [0xd48215+2ad3f5]
+	chromedriver!GetHandleVerifier [0xac4c18+29df8]
+	chromedriver!GetHandleVerifier [0xacc6fd+318dd]
+	chromedriver!GetHandleVerifier [0xab3c78+18e58]
+	chromedriver!GetHandleVerifier [0xab3e42+19022]
+	chromedriver!GetHandleVerifier [0xa9d45f+263f]
+	KERNEL32!BaseThreadInitThunk [0x75de5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7784d83b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7784d7c1+231]
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\0501s\Music\LINKEDIN\linkedin_bot.py", line 138, in login
+    raise Exception("Could not find login fields on page. Please ensure you are on the correct login screen.")
+Exception: Could not find login fields on page. Please ensure you are on the correct login screen.
+2026-05-01 02:00:36,935 - LinkedInAutomation - INFO - [BotThread] - Browser closed.
+2026-05-01 02:00:40,865 - LinkedInAutomation - INFO - [MainThread] - Stop signal received. Cleaning up...
+2026-05-01 02:00:57,239 - LinkedInAutomation - INFO - [MainThread] - Browser closed.
+2026-05-01 02:01:36,190 - LinkedInAutomation - INFO - [MainThread] - Initializing Application...
+2026-05-01 02:01:36,826 - LinkedInAutomation - INFO - [MainThread] - GUI Started.
+2026-05-01 02:01:39,721 - LinkedInAutomation - INFO - [BotThread] - Initializing secure browser environment...
+2026-05-01 02:01:55,185 - LinkedInAutomation - INFO - [BotThread] - Session cookies loaded.
+2026-05-01 02:02:01,094 - LinkedInAutomation - INFO - [BotThread] - Session expired. Logging in fresh...
+2026-05-01 02:02:01,094 - LinkedInAutomation - INFO - [BotThread] - Navigating to LinkedIn...
+2026-05-01 02:03:19,126 - LinkedInAutomation - INFO - [BotThread] - Specific fields not found, checking iframes...
+2026-05-01 02:03:19,411 - LinkedInAutomation - INFO - [BotThread] - Iframe search failed, searching for any inputs...
+2026-05-01 02:03:19,557 - LinkedInAutomation - INFO - [BotThread] - Login error details: Could not find login fields on page. Please ensure you are on the correct login screen.
+2026-05-01 02:03:19,557 - LinkedInAutomation - ERROR - [BotThread] - Login error: Could not find login fields on page. Please ensure you are on the correct login screen.
+Traceback (most recent call last):
+  File "C:\Users\0501s\Music\LINKEDIN\linkedin_bot.py", line 118, in login
+    email_field = wait.until(EC.visibility_of_element_located((By.XPATH, "//input[@id='username' or @name='session_key' or contains(@aria-label, 'Email')]")))
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\support\wait.py", line 122, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0xaab373+10553]
+	chromedriver!GetHandleVerifier [0xaab4a4+10684]
+	chromedriver!(No symbol) [0x8b1e10]
+	chromedriver!(No symbol) [0x8fa9da]
+	chromedriver!(No symbol) [0x8fac7b]
+	chromedriver!(No symbol) [0x93d162]
+	chromedriver!(No symbol) [0x91d8b4]
+	chromedriver!(No symbol) [0x93aa36]
+	chromedriver!(No symbol) [0x91d606]
+	chromedriver!(No symbol) [0x8f0039]
+	chromedriver!(No symbol) [0x8f0df4]
+	chromedriver!GetHandleVerifier [0xd2ddb4+292f94]
+	chromedriver!GetHandleVerifier [0xd2937d+28e55d]
+	chromedriver!GetHandleVerifier [0xd48215+2ad3f5]
+	chromedriver!GetHandleVerifier [0xac4c18+29df8]
+	chromedriver!GetHandleVerifier [0xacc6fd+318dd]
+	chromedriver!GetHandleVerifier [0xab3c78+18e58]
+	chromedriver!GetHandleVerifier [0xab3e42+19022]
+	chromedriver!GetHandleVerifier [0xa9d45f+263f]
+	KERNEL32!BaseThreadInitThunk [0x75de5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7784d83b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7784d7c1+231]
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\0501s\Music\LINKEDIN\linkedin_bot.py", line 142, in login
+    raise Exception("Could not find login fields on page. Please ensure you are on the correct login screen.")
+Exception: Could not find login fields on page. Please ensure you are on the correct login screen.
+2026-05-01 02:03:22,416 - LinkedInAutomation - INFO - [BotThread] - Browser closed.
+2026-05-01 02:06:59,902 - LinkedInAutomation - INFO - [MainThread] - Initializing Application...
+2026-05-01 02:07:00,498 - LinkedInAutomation - INFO - [MainThread] - GUI Started.
+2026-05-01 02:07:14,306 - LinkedInAutomation - INFO - [MainThread] - Stop signal received. Cleaning up...
+2026-05-01 02:07:30,640 - LinkedInAutomation - INFO - [MainThread] - Browser closed.
+2026-05-01 02:07:32,894 - LinkedInAutomation - INFO - [BotThread] - Initializing secure browser environment...
+2026-05-01 02:07:38,367 - LinkedInAutomation - INFO - [BotThread] - Navigating to login page...
+2026-05-01 02:07:45,497 - LinkedInAutomation - INFO - [BotThread] - Looking for login fields...
+2026-05-01 02:07:45,577 - LinkedInAutomation - INFO - [BotThread] - Found login fields. Entering credentials...
+2026-05-01 02:07:49,100 - LinkedInAutomation - INFO - [BotThread] - Clicking Sign In...
+2026-05-01 02:07:49,386 - LinkedInAutomation - INFO - [BotThread] - Waiting for login to complete...
+2026-05-01 02:08:19,777 - LinkedInAutomation - INFO - [BotThread] - Login failed. Still on login page after 30 seconds.
+2026-05-01 02:08:22,285 - LinkedInAutomation - INFO - [BotThread] - Browser closed.
+2026-05-01 02:08:37,653 - LinkedInAutomation - INFO - [MainThread] - Stop signal received. Cleaning up...
+2026-05-01 02:08:54,019 - LinkedInAutomation - INFO - [MainThread] - Browser closed.
+2026-05-01 02:10:48,003 - LinkedInAutomation - INFO - [MainThread] - Initializing Application...
+2026-05-01 02:10:48,671 - LinkedInAutomation - INFO - [MainThread] - GUI Started.
+2026-05-01 02:10:56,913 - LinkedInAutomation - INFO - [BotThread] - Initializing secure browser environment...
+2026-05-01 02:11:03,330 - LinkedInAutomation - INFO - [BotThread] - Navigating to login page...
+2026-05-01 02:11:11,189 - LinkedInAutomation - INFO - [BotThread] - Looking for login fields...
+2026-05-01 02:11:11,250 - LinkedInAutomation - INFO - [BotThread] - Found login fields. Entering credentials...
+2026-05-01 02:11:15,230 - LinkedInAutomation - INFO - [BotThread] - Clicking Sign In...
+2026-05-01 02:11:24,849 - LinkedInAutomation - INFO - [BotThread] - Waiting for login to complete...
+2026-05-01 02:11:26,716 - LinkedInAutomation - INFO - [BotThread] - Login successful! Reached feed.
+2026-05-01 02:11:26,924 - LinkedInAutomation - INFO - [BotThread] - Session cookies saved.
+2026-05-01 02:12:49,677 - LinkedInAutomation - INFO - [BotThread] - Automation error: Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=147.0.7727.117)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0xaab373+10553]
+	chromedriver!GetHandleVerifier [0xaab4a4+10684]
+	chromedriver!(No symbol) [0x8b1e10]
+	chromedriver!(No symbol) [0x8af31e]
+	chromedriver!(No symbol) [0x8a2414]
+	chromedriver!(No symbol) [0x8a3e6c]
+	chromedriver!(No symbol) [0x8a289f]
+	chromedriver!(No symbol) [0x8a21e5]
+	chromedriver!(No symbol) [0x8a1ee5]
+	chromedriver!(No symbol) [0x89fff8]
+	chromedriver!(No symbol) [0x8a070a]
+	chromedriver!(No symbol) [0x8b58ae]
+	chromedriver!(No symbol) [0x93b4a4]
+	chromedriver!(No symbol) [0x91d86c]
+	chromedriver!(No symbol) [0x93aa36]
+	chromedriver!(No symbol) [0x91d606]
+	chromedriver!(No symbol) [0x8f0039]
+	chromedriver!(No symbol) [0x8f0df4]
+	chromedriver!GetHandleVerifier [0xd2ddb4+292f94]
+	chromedriver!GetHandleVerifier [0xd2937d+28e55d]
+	chromedriver!GetHandleVerifier [0xd48215+2ad3f5]
+	chromedriver!GetHandleVerifier [0xac4c18+29df8]
+	chromedriver!GetHandleVerifier [0xacc6fd+318dd]
+	chromedriver!GetHandleVerifier [0xab3c78+18e58]
+	chromedriver!GetHandleVerifier [0xab3e42+19022]
+	chromedriver!GetHandleVerifier [0xa9d45f+263f]
+	KERNEL32!BaseThreadInitThunk [0x75de5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7784d83b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7784d7c1+231]
+
+2026-05-01 02:12:49,678 - LinkedInAutomation - ERROR - [BotThread] - Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=147.0.7727.117)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0xaab373+10553]
+	chromedriver!GetHandleVerifier [0xaab4a4+10684]
+	chromedriver!(No symbol) [0x8b1e10]
+	chromedriver!(No symbol) [0x8af31e]
+	chromedriver!(No symbol) [0x8a2414]
+	chromedriver!(No symbol) [0x8a3e6c]
+	chromedriver!(No symbol) [0x8a289f]
+	chromedriver!(No symbol) [0x8a21e5]
+	chromedriver!(No symbol) [0x8a1ee5]
+	chromedriver!(No symbol) [0x89fff8]
+	chromedriver!(No symbol) [0x8a070a]
+	chromedriver!(No symbol) [0x8b58ae]
+	chromedriver!(No symbol) [0x93b4a4]
+	chromedriver!(No symbol) [0x91d86c]
+	chromedriver!(No symbol) [0x93aa36]
+	chromedriver!(No symbol) [0x91d606]
+	chromedriver!(No symbol) [0x8f0039]
+	chromedriver!(No symbol) [0x8f0df4]
+	chromedriver!GetHandleVerifier [0xd2ddb4+292f94]
+	chromedriver!GetHandleVerifier [0xd2937d+28e55d]
+	chromedriver!GetHandleVerifier [0xd48215+2ad3f5]
+	chromedriver!GetHandleVerifier [0xac4c18+29df8]
+	chromedriver!GetHandleVerifier [0xacc6fd+318dd]
+	chromedriver!GetHandleVerifier [0xab3c78+18e58]
+	chromedriver!GetHandleVerifier [0xab3e42+19022]
+	chromedriver!GetHandleVerifier [0xa9d45f+263f]
+	KERNEL32!BaseThreadInitThunk [0x75de5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7784d83b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7784d7c1+231]
+Traceback (most recent call last):
+  File "C:\Users\0501s\Music\LINKEDIN\linkedin_bot.py", line 323, in run_automation
+    self.driver.get(search_url)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\remote\webdriver.py", line 452, in get
+    self.execute(Command.GET, {"url": url})
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\remote\webdriver.py", line 432, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.WebDriverException: Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=147.0.7727.117)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0xaab373+10553]
+	chromedriver!GetHandleVerifier [0xaab4a4+10684]
+	chromedriver!(No symbol) [0x8b1e10]
+	chromedriver!(No symbol) [0x8af31e]
+	chromedriver!(No symbol) [0x8a2414]
+	chromedriver!(No symbol) [0x8a3e6c]
+	chromedriver!(No symbol) [0x8a289f]
+	chromedriver!(No symbol) [0x8a21e5]
+	chromedriver!(No symbol) [0x8a1ee5]
+	chromedriver!(No symbol) [0x89fff8]
+	chromedriver!(No symbol) [0x8a070a]
+	chromedriver!(No symbol) [0x8b58ae]
+	chromedriver!(No symbol) [0x93b4a4]
+	chromedriver!(No symbol) [0x91d86c]
+	chromedriver!(No symbol) [0x93aa36]
+	chromedriver!(No symbol) [0x91d606]
+	chromedriver!(No symbol) [0x8f0039]
+	chromedriver!(No symbol) [0x8f0df4]
+	chromedriver!GetHandleVerifier [0xd2ddb4+292f94]
+	chromedriver!GetHandleVerifier [0xd2937d+28e55d]
+	chromedriver!GetHandleVerifier [0xd48215+2ad3f5]
+	chromedriver!GetHandleVerifier [0xac4c18+29df8]
+	chromedriver!GetHandleVerifier [0xacc6fd+318dd]
+	chromedriver!GetHandleVerifier [0xab3c78+18e58]
+	chromedriver!GetHandleVerifier [0xab3e42+19022]
+	chromedriver!GetHandleVerifier [0xa9d45f+263f]
+	KERNEL32!BaseThreadInitThunk [0x75de5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7784d83b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7784d7c1+231]
+
+2026-05-01 02:12:52,442 - LinkedInAutomation - INFO - [BotThread] - Browser closed.
+2026-05-01 02:14:02,587 - LinkedInAutomation - INFO - [MainThread] - Initializing Application...
+2026-05-01 02:14:03,484 - LinkedInAutomation - INFO - [MainThread] - GUI Started.
+2026-05-01 02:14:06,445 - LinkedInAutomation - INFO - [BotThread] - Initializing secure browser environment...
+2026-05-01 02:14:09,200 - LinkedInAutomation - INFO - [BotThread] - CRITICAL: Driver initialization failed: Could not reach host. Are you offline?
+2026-05-01 02:14:09,201 - LinkedInAutomation - ERROR - [BotThread] - Could not reach host. Are you offline?
+Traceback (most recent call last):
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\urllib3\connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\urllib3\util\connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\socket.py", line 983, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\urllib3\connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ~~~~~~~~~~~~~~^^
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\urllib3\connection.py", line 211, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='googlechromelabs.github.io', port=443): Failed to resolve 'googlechromelabs.github.io' ([Errno 11001] getaddrinfo failed)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\requests\adapters.py", line 645, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\urllib3\util\retry.py", line 535, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='googlechromelabs.github.io', port=443): Max retries exceeded with url: /chrome-for-testing/latest-patch-versions-per-build.json (Caused by NameResolutionError("HTTPSConnection(host='googlechromelabs.github.io', port=443): Failed to resolve 'googlechromelabs.github.io' ([Errno 11001] getaddrinfo failed)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\webdriver_manager\core\http.py", line 32, in get
+    resp = requests.get(
+        url=url, verify=self._ssl_verify, stream=True, **kwargs)
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\requests\sessions.py", line 592, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\requests\sessions.py", line 706, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\requests\adapters.py", line 678, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='googlechromelabs.github.io', port=443): Max retries exceeded with url: /chrome-for-testing/latest-patch-versions-per-build.json (Caused by NameResolutionError("HTTPSConnection(host='googlechromelabs.github.io', port=443): Failed to resolve 'googlechromelabs.github.io' ([Errno 11001] getaddrinfo failed)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\0501s\Music\LINKEDIN\linkedin_bot.py", line 65, in init_driver
+    service = Service(ChromeDriverManager().install())
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\webdriver_manager\chrome.py", line 40, in install
+    driver_path = self._get_driver_binary_path(self.driver)
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\webdriver_manager\core\manager.py", line 35, in _get_driver_binary_path
+    binary_path = self._cache_manager.find_driver(driver)
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\webdriver_manager\core\driver_cache.py", line 107, in find_driver
+    driver_version = self.get_cache_key_driver_version(driver)
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\webdriver_manager\core\driver_cache.py", line 154, in get_cache_key_driver_version
+    return driver.get_driver_version_to_download()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\webdriver_manager\core\driver.py", line 48, in get_driver_version_to_download
+    return self.get_latest_release_version()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\webdriver_manager\drivers\chrome.py", line 59, in get_latest_release_version
+    response = self._http_client.get(url)
+  File "C:\Users\0501s\AppData\Roaming\Python\Python314\site-packages\webdriver_manager\core\http.py", line 35, in get
+    raise exceptions.ConnectionError(f"Could not reach host. Are you offline?")
+requests.exceptions.ConnectionError: Could not reach host. Are you offline?
+2026-05-01 02:15:43,346 - LinkedInAutomation - INFO - [MainThread] - Initializing Application...
+2026-05-01 02:15:44,123 - LinkedInAutomation - INFO - [MainThread] - GUI Started.
+2026-05-01 02:15:56,724 - LinkedInAutomation - INFO - [BotThread] - Initializing secure browser environment...
+2026-05-01 02:16:11,043 - LinkedInAutomation - INFO - [MainThread] - Stop signal received. Cleaning up...
+2026-05-01 02:16:20,568 - LinkedInAutomation - INFO - [BotThread] - Session cookies loaded.
+2026-05-01 02:16:22,040 - LinkedInAutomation - INFO - [BotThread] - Resumed session via cookies.
+2026-05-01 02:16:25,307 - LinkedInAutomation - INFO - [BotThread] - Searching page 1 for 'game'...
+2026-05-01 02:16:40,079 - LinkedInAutomation - INFO - [BotThread] - Page 1: Found 0 Connect buttons.
+2026-05-01 02:16:40,534 - LinkedInAutomation - INFO - [BotThread] - DEBUG - First 20 button labels on page: ['(no label)', 'Close jump menu', 'Home, 1 new notification', 'Me', 'For Business', 'All filters', 'Follow Jayraj Parmar', 'Are these results helpful? Yes, these search resul', 'Are these results helpful? No, these search result', '(no label)', 'Page 1', 'Page 2', 'Page 3', 'Page 4', 'Page 5', 'Page 6', 'Page 7', 'Page 8', 'Page 9', 'Page 10']
+2026-05-01 02:16:40,535 - LinkedInAutomation - INFO - [BotThread] - Page 1: No Connect buttons found. Trying next page...
+2026-05-01 02:16:42,611 - LinkedInAutomation - INFO - [BotThread] - Searching page 2 for 'game'...
+2026-05-01 02:16:56,215 - LinkedInAutomation - INFO - [BotThread] - Page 2: Found 0 Connect buttons.
+2026-05-01 02:16:56,602 - LinkedInAutomation - INFO - [BotThread] - DEBUG - First 20 button labels on page: ['(no label)', 'Close jump menu', 'Home, 1 new notification', 'Me', 'For Business', 'All filters', 'Follow Yukti Choudhary', 'Follow Himank Agarwal', 'Previous', 'Page 1', 'Page 2', 'Page 3', 'Page 4', 'Page 5', 'Page 6', 'Page 7', 'Page 8', 'Page 9', 'Page 10', 'Next']
+2026-05-01 02:16:56,602 - LinkedInAutomation - INFO - [BotThread] - Page 2: No Connect buttons found. Trying next page...
+2026-05-01 02:16:58,093 - LinkedInAutomation - INFO - [BotThread] - Searching page 3 for 'game'...
+2026-05-01 02:17:10,291 - LinkedInAutomation - INFO - [BotThread] - Page 3: Found 0 Connect buttons.
+2026-05-01 02:17:10,978 - LinkedInAutomation - INFO - [BotThread] - DEBUG - First 20 button labels on page: ['(no label)', 'Close jump menu', 'Home, 1 new notification', 'Me', 'For Business', 'All filters', 'Follow Aman Pandey', 'Previous', 'Page 1', 'Page 2', 'Page 3', 'Page 4', 'Page 5', 'Page 6', 'Page 7', 'Page 8', 'Page 9', 'Page 10', 'Next', 'Dismiss']
+2026-05-01 02:17:10,979 - LinkedInAutomation - INFO - [BotThread] - Page 3: No Connect buttons found. Trying next page...
+2026-05-01 02:17:12,385 - LinkedInAutomation - INFO - [BotThread] - Searching page 4 for 'game'...
+2026-05-01 02:17:20,515 - LinkedInAutomation - INFO - [MainThread] - Stop signal received. Cleaning up...
+2026-05-01 02:17:21,713 - LinkedInAutomation - INFO - [MainThread] - Stop signal received. Cleaning up...
+2026-05-01 02:17:25,832 - LinkedInAutomation - INFO - [MainThread] - Browser closed.
+2026-05-01 02:18:17,446 - LinkedInAutomation - INFO - [MainThread] - Initializing Application...
+2026-05-01 02:18:18,243 - LinkedInAutomation - INFO - [MainThread] - GUI Started.
+2026-05-01 02:18:22,387 - LinkedInAutomation - INFO - [BotThread] - Initializing secure browser environment...
+2026-05-01 02:18:39,001 - LinkedInAutomation - INFO - [BotThread] - Session cookies loaded.
+2026-05-01 02:18:42,247 - LinkedInAutomation - INFO - [BotThread] - Resumed session via cookies.
+2026-05-01 02:18:45,182 - LinkedInAutomation - INFO - [BotThread] - Searching page 1 for 'game'...
+2026-05-01 02:18:59,238 - LinkedInAutomation - INFO - [BotThread] - Page 1: Found 0 Connect buttons.
+2026-05-01 02:18:59,642 - LinkedInAutomation - INFO - [BotThread] - DEBUG - First 20 button labels on page: ['(no label)', 'Close jump menu', 'Home, 1 new notification', 'Me', 'For Business', 'All filters', 'Follow Jayraj Parmar', 'Are these results helpful? Yes, these search resul', 'Are these results helpful? No, these search result', '(no label)', 'Page 1', 'Page 2', 'Page 3', 'Page 4', 'Page 5', 'Page 6', 'Page 7', 'Page 8', 'Page 9', 'Page 10']
+2026-05-01 02:18:59,642 - LinkedInAutomation - INFO - [BotThread] - Page 1: No Connect buttons found. Trying next page...
+2026-05-01 02:19:00,953 - LinkedInAutomation - INFO - [BotThread] - Searching page 2 for 'game'...
+2026-05-01 02:19:14,606 - LinkedInAutomation - INFO - [BotThread] - Page 2: Found 0 Connect buttons.
+2026-05-01 02:19:15,062 - LinkedInAutomation - INFO - [BotThread] - DEBUG - First 20 button labels on page: ['(no label)', 'Close jump menu', 'Home, 1 new notification', 'Me', 'For Business', 'All filters', 'Follow Yukti Choudhary', 'Follow Himank Agarwal', 'Previous', 'Page 1', 'Page 2', 'Page 3', 'Page 4', 'Page 5', 'Page 6', 'Page 7', 'Page 8', 'Page 9', 'Page 10', 'Next']
+2026-05-01 02:19:15,062 - LinkedInAutomation - INFO - [BotThread] - Page 2: No Connect buttons found. Trying next page...
+2026-05-01 02:19:16,469 - LinkedInAutomation - INFO - [BotThread] - Searching page 3 for 'game'...
+2026-05-01 02:19:29,248 - LinkedInAutomation - INFO - [BotThread] - Page 3: Found 0 Connect buttons.
+2026-05-01 02:19:29,640 - LinkedInAutomation - INFO - [BotThread] - DEBUG - First 20 button labels on page: ['(no label)', 'Close jump menu', 'Home, 1 new notification', 'Me', 'For Business', 'All filters', 'Follow Aman Pandey', 'Previous', 'Page 1', 'Page 2', 'Page 3', 'Page 4', 'Page 5', 'Page 6', 'Page 7', 'Page 8', 'Page 9', 'Page 10', 'Next', 'Dismiss']
+2026-05-01 02:19:29,640 - LinkedInAutomation - INFO - [BotThread] - Page 3: No Connect buttons found. Trying next page...
+2026-05-01 02:19:31,655 - LinkedInAutomation - INFO - [BotThread] - Searching page 4 for 'game'...
+2026-05-01 02:19:43,778 - LinkedInAutomation - INFO - [BotThread] - Page 4: Found 0 Connect buttons.
+2026-05-01 02:19:44,142 - LinkedInAutomation - INFO - [BotThread] - DEBUG - First 20 button labels on page: ['(no label)', 'Close jump menu', 'Home, 1 new notification', 'Me', 'For Business', 'All filters', 'Follow Viraj Sharma', 'Previous', 'Page 1', 'Page 2', 'Page 3', 'Page 4', 'Page 5', 'Page 6', 'Page 7', 'Page 8', 'Page 9', 'Page 10', 'Next', 'Dismiss']
+2026-05-01 02:19:44,142 - LinkedInAutomation - INFO - [BotThread] - Page 4: No Connect buttons found. Trying next page...
+2026-05-01 02:19:45,742 - LinkedInAutomation - INFO - [BotThread] - Searching page 5 for 'game'...
+2026-05-01 02:19:57,928 - LinkedInAutomation - INFO - [BotThread] - Page 5: Found 0 Connect buttons.
+2026-05-01 02:19:58,463 - LinkedInAutomation - INFO - [BotThread] - DEBUG - First 20 button labels on page: ['(no label)', 'Close jump menu', 'Home, 1 new notification', 'Me', 'For Business', 'All filters', 'Follow saurabh chhabra', 'Follow Faisal Mujahid', 'Previous', 'Page 1', 'Page 2', 'Page 3', 'Page 4', 'Page 5', 'Page 6', 'Page 7', 'Page 8', 'Page 9', 'Page 10', 'Next']
+2026-05-01 02:19:58,463 - LinkedInAutomation - INFO - [BotThread] - Page 5: No Connect buttons found. Trying next page...
+2026-05-01 02:19:58,463 - LinkedInAutomation - INFO - [BotThread] - Automation complete. Total requests sent: 0
+2026-05-01 02:20:01,144 - LinkedInAutomation - INFO - [BotThread] - Browser closed.
+2026-05-01 02:21:10,385 - LinkedInAutomation - INFO - [MainThread] - Initializing Application...
+2026-05-01 02:21:11,132 - LinkedInAutomation - INFO - [MainThread] - GUI Started.
+2026-05-01 02:21:19,853 - LinkedInAutomation - INFO - [BotThread] - Initializing secure browser environment...
+2026-05-01 02:21:36,258 - LinkedInAutomation - INFO - [BotThread] - Session cookies loaded.
+2026-05-01 02:21:36,312 - LinkedInAutomation - INFO - [BotThread] - Resumed session via cookies.
+2026-05-01 02:21:38,859 - LinkedInAutomation - INFO - [BotThread] - Searching page 1 for 'game'...
+2026-05-01 02:21:58,262 - LinkedInAutomation - INFO - [BotThread] - Page 1: Found 12 Connect buttons.
+2026-05-01 02:21:58,275 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Abhishek Kumar Yadav to connect
+2026-05-01 02:22:06,594 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:22:06,671 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Lakshay Aggarwal to connect
+2026-05-01 02:22:15,659 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:22:15,729 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: someone
+2026-05-01 02:22:25,778 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:22:25,814 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Alina Fatma to connect
+2026-05-01 02:22:33,892 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:22:34,267 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Tushar Upadhyay to connect
+2026-05-01 02:22:41,621 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:22:41,690 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: someone
+2026-05-01 02:22:49,396 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:22:49,427 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Ansh Gupta to connect
+2026-05-01 02:22:56,396 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:22:56,520 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Siraj uddin to connect
+2026-05-01 02:23:03,017 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:23:03,080 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Yuvaraj B to connect
+2026-05-01 02:23:09,813 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:23:09,888 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: someone
+2026-05-01 02:23:17,353 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:23:17,382 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Nitish Kapur to connect
+2026-05-01 02:23:25,613 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:23:25,692 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Ankit Kumar to connect
+2026-05-01 02:23:33,926 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:23:35,417 - LinkedInAutomation - INFO - [BotThread] - Searching page 2 for 'game'...
+2026-05-01 02:23:53,127 - LinkedInAutomation - INFO - [BotThread] - Page 2: Found 9 Connect buttons.
+2026-05-01 02:23:53,145 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Mohit Atkaan to connect
+2026-05-01 02:24:00,109 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:24:00,197 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Mohit Sharma to connect
+2026-05-01 02:24:09,650 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:24:09,759 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Kushar Raj Kashyap to connect
+2026-05-01 02:24:19,038 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:24:19,122 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite RamiReddy Ugra Narasimha Reddy to connect
+2026-05-01 02:24:27,558 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:24:27,628 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Vyankesh Dighore to connect
+2026-05-01 02:24:36,875 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:24:36,961 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Sudipta Gayen to connect
+2026-05-01 02:24:45,156 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:24:45,230 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: someone
+2026-05-01 02:24:55,223 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:24:55,258 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Vrishabh Keniel to connect
+2026-05-01 02:25:02,976 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:25:03,073 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Tejaswai Swarnam to connect
+2026-05-01 02:25:08,495 - LinkedInAutomation - INFO - [MainThread] - Stop signal received. Cleaning up...
+2026-05-01 02:25:09,857 - LinkedInAutomation - INFO - [MainThread] - Stop signal received. Cleaning up...
+2026-05-01 02:25:10,717 - LinkedInAutomation - ERROR - [BotThread] - Error handling connection modal: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-01 02:25:12,737 - LinkedInAutomation - INFO - [MainThread] - Browser closed.
+2026-05-01 02:25:14,500 - LinkedInAutomation - INFO - [MainThread] - Stop signal received. Cleaning up...
+2026-05-01 02:26:12,311 - LinkedInAutomation - INFO - [MainThread] - Initializing Application...
+2026-05-01 02:26:13,253 - LinkedInAutomation - INFO - [MainThread] - GUI Started.
+2026-05-01 02:26:22,061 - LinkedInAutomation - INFO - [BotThread] - Initializing secure browser environment...
+2026-05-01 02:26:39,191 - LinkedInAutomation - INFO - [BotThread] - Session cookies loaded.
+2026-05-01 02:26:40,257 - LinkedInAutomation - INFO - [BotThread] - Resumed session via cookies.
+2026-05-01 02:26:42,808 - LinkedInAutomation - INFO - [BotThread] - Searching page 1 for 'game'...
+2026-05-01 02:26:59,657 - LinkedInAutomation - INFO - [BotThread] - Page 1: Found 12 Connect buttons.
+2026-05-01 02:26:59,694 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Abhishek Kumar Yadav to connect
+2026-05-01 02:27:07,479 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:27:07,557 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Lakshay Aggarwal to connect
+2026-05-01 02:27:16,829 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:27:16,894 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: someone
+2026-05-01 02:27:26,486 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:27:26,514 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Alina Fatma to connect
+2026-05-01 02:27:35,731 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:27:35,813 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Tushar Upadhyay to connect
+2026-05-01 02:27:42,894 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:27:42,959 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: someone
+2026-05-01 02:27:50,223 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:27:50,266 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Ansh Gupta to connect
+2026-05-01 02:27:56,987 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:27:57,068 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Siraj uddin to connect
+2026-05-01 02:28:05,455 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:28:05,525 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Yuvaraj B to connect
+2026-05-01 02:28:13,316 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:28:13,385 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: someone
+2026-05-01 02:28:20,683 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:28:20,717 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Nitish Kapur to connect
+2026-05-01 02:28:28,626 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:28:28,716 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Ankit Kumar to connect
+2026-05-01 02:28:35,246 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:28:37,312 - LinkedInAutomation - INFO - [BotThread] - Searching page 2 for 'game'...
+2026-05-01 02:28:59,112 - LinkedInAutomation - INFO - [MainThread] - Initializing Application...
+2026-05-01 02:29:00,042 - LinkedInAutomation - INFO - [MainThread] - GUI Started.
+2026-05-01 02:29:06,234 - LinkedInAutomation - INFO - [BotThread] - Initializing secure browser environment...
+2026-05-01 02:29:22,289 - LinkedInAutomation - INFO - [BotThread] - Session cookies loaded.
+2026-05-01 02:29:22,310 - LinkedInAutomation - INFO - [BotThread] - Resumed session via cookies.
+2026-05-01 02:29:25,246 - LinkedInAutomation - INFO - [BotThread] - Searching page 1 for 'game'...
+2026-05-01 02:29:46,497 - LinkedInAutomation - INFO - [BotThread] - Page 1: Found 12 Connect buttons.
+2026-05-01 02:29:46,515 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Abhishek Kumar Yadav to connect
+2026-05-01 02:29:54,828 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:29:54,926 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Lakshay Aggarwal to connect
+2026-05-01 02:30:04,633 - LinkedInAutomation - INFO - [BotThread] - ✅ SUCCESS (1/1): Connection sent (auto-accepted)!
+2026-05-01 02:30:08,722 - LinkedInAutomation - INFO - [BotThread] - Automation complete. Total requests sent: 1
+2026-05-01 02:30:11,321 - LinkedInAutomation - INFO - [BotThread] - Browser closed.
+2026-05-01 02:30:24,389 - LinkedInAutomation - INFO - [BotThread] - Initializing secure browser environment...
+2026-05-01 02:30:40,151 - LinkedInAutomation - INFO - [BotThread] - Session cookies loaded.
+2026-05-01 02:30:41,019 - LinkedInAutomation - INFO - [BotThread] - Resumed session via cookies.
+2026-05-01 02:30:44,613 - LinkedInAutomation - INFO - [BotThread] - Searching page 1 for 'cybersecurity'...
+2026-05-01 02:31:00,000 - LinkedInAutomation - INFO - [BotThread] - Page 1: Found 10 Connect buttons.
+2026-05-01 02:31:00,017 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Alok kumar singh to connect
+2026-05-01 02:31:09,193 - LinkedInAutomation - INFO - [BotThread] - Connection modal not found or already sent.
+2026-05-01 02:31:09,261 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Harshit Kumar to connect
+2026-05-01 02:31:19,994 - LinkedInAutomation - INFO - [BotThread] - ✅ SUCCESS (1/1): Connection sent (auto-accepted)!
+2026-05-01 02:31:25,194 - LinkedInAutomation - INFO - [BotThread] - Automation complete. Total requests sent: 1
+2026-05-01 02:31:27,944 - LinkedInAutomation - INFO - [BotThread] - Browser closed.
+2026-05-01 02:31:28,939 - LinkedInAutomation - INFO - [BotThread] - Initializing secure browser environment...
+2026-05-01 02:31:42,728 - LinkedInAutomation - INFO - [BotThread] - Session cookies loaded.
+2026-05-01 02:31:44,427 - LinkedInAutomation - INFO - [BotThread] - Resumed session via cookies.
+2026-05-01 02:31:47,270 - LinkedInAutomation - INFO - [BotThread] - Searching page 1 for 'cybersecurity'...
+2026-05-01 02:32:03,398 - LinkedInAutomation - INFO - [BotThread] - Page 1: Found 9 Connect buttons.
+2026-05-01 02:32:03,414 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Harshit Kumar to connect
+2026-05-01 02:32:12,237 - LinkedInAutomation - INFO - [BotThread] - ✅ SUCCESS (1/3): Connection sent (auto-accepted)!
+2026-05-01 02:32:15,515 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Kaustuv Kanahaya to connect
+2026-05-01 02:32:25,625 - LinkedInAutomation - INFO - [BotThread] - ✅ SUCCESS (2/3): Connection sent (auto-accepted)!
+2026-05-01 02:32:31,071 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Aman Kumar to connect
+2026-05-01 02:32:40,013 - LinkedInAutomation - INFO - [BotThread] - ✅ SUCCESS (3/3): Connection sent (auto-accepted)!
+2026-05-01 02:32:45,239 - LinkedInAutomation - INFO - [BotThread] - Automation complete. Total requests sent: 3
+2026-05-01 02:32:47,808 - LinkedInAutomation - INFO - [BotThread] - Browser closed.
+2026-05-01 02:39:08,666 - LinkedInAutomation - INFO - [MainThread] - Stop signal received. Cleaning up...
+2026-05-01 02:39:37,905 - LinkedInAutomation - INFO - [MainThread] - Initializing Application...
+2026-05-01 02:39:38,555 - LinkedInAutomation - INFO - [MainThread] - GUI Started.
+2026-05-01 02:41:18,975 - LinkedInAutomation - INFO - [MainThread] - Initializing Application...
+2026-05-01 02:41:19,520 - LinkedInAutomation - INFO - [MainThread] - GUI Started.
+2026-05-01 02:41:45,588 - LinkedInAutomation - INFO - [BotThread] - Initializing secure browser environment...
+2026-05-01 02:41:59,420 - LinkedInAutomation - INFO - [BotThread] - Session cookies loaded.
+2026-05-01 02:42:00,197 - LinkedInAutomation - INFO - [BotThread] - Resumed session via cookies.
+2026-05-01 02:42:03,110 - LinkedInAutomation - INFO - [BotThread] - Searching page 1 for 'game'...
+2026-05-01 02:42:17,527 - LinkedInAutomation - INFO - [BotThread] - Page 1: Found 11 Connect buttons.
+2026-05-01 02:42:17,539 - LinkedInAutomation - INFO - [BotThread] - Attempting to connect: Invite Lakshay Aggarwal to connect
+2026-05-01 02:42:27,109 - LinkedInAutomation - INFO - [BotThread] - ✅ SUCCESS (1/1): Connection sent (auto-accepted)!
+2026-05-01 02:42:31,259 - LinkedInAutomation - INFO - [BotThread] - Automation complete. Total requests sent: 1
+2026-05-01 02:42:33,786 - LinkedInAutomation - INFO - [BotThread] - Browser closed.
+2026-05-01 02:42:36,828 - LinkedInAutomation - INFO - [MainThread] - Stop signal received. Cleaning up...
